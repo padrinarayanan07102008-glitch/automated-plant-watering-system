@@ -16,7 +16,7 @@ to a DC water pump.
 6. The process repeats to maintain the required moisture level.
 
 ## Components
-See [Components_List.txt](Components_List.txt).
+See [Components_List.txt](Components--List.txt).
 
 ## Pin Connections (example used in the sketch)
 
