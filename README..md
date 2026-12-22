@@ -46,7 +46,7 @@ your relay is active-low or active-high and set `RELAY_ACTIVE_LOW` accordingly.
 - Use a separate correctly rated supply for the pump.
 - Check pump voltage/current and relay contact ratings.
 - Test the relay and pump with water tubing secured.
-- Avoid leaving the pump running unattended during initial testing.
+- Avoid leaving the pump running unattended during initial testing..
 
 ## Project Files
 - `Automatic_Plant_Watering_System.ino` – Arduino source code
