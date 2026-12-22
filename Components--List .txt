@@ -1,0 +1,38 @@
+AUTOMATIC PLANT WATERING SYSTEM
+================================
+
+MAIN COMPONENTS
+1. Arduino UNO – 1
+2. Soil moisture sensor with analog output (AO) – 1
+3. 5V single-channel relay module – 1
+4. Mini DC water pump – 1
+5. Water container/reservoir – 1
+6. Water pipe/tube – as required
+7. Suitable external power supply for the water pump – 1
+8. Jumper wires – as required
+9. Breadboard or prototype board – 1
+10. Plant pot and soil – 1
+
+CONNECTIONS USED IN THE PROVIDED EXAMPLE CODE
+- Soil moisture sensor VCC -> Arduino 5V (if supported by sensor)
+- Soil moisture sensor GND -> Arduino GND
+- Soil moisture sensor AO -> Arduino A0
+- Relay module IN -> Arduino D7
+- Relay module VCC/GND -> supply as specified by the module
+- Pump -> relay COM and NO contacts, powered from a separate suitable supply
+
+WORKING
+The moisture sensor measures the soil moisture level. The Arduino reads the
+analog value and estimates a moisture percentage using calibrated dry and wet
+sensor values. If the moisture percentage is below the threshold, the relay
+switches the pump on for a short period. The pump then turns off and the
+system waits for water to spread through the soil before measuring again.
+
+IMPORTANT
+- The pin numbers and components above are an assumed common arrangement.
+  Confirm them against the actual prototype before connecting power.
+- DRY_VALUE and WET_VALUE in the sketch must be calibrated for your sensor.
+- Relay boards may be active-low or active-high. Set RELAY_ACTIVE_LOW correctly.
+- Never power a pump directly from an Arduino GPIO pin.
+- Use a pump supply rated for the pump and suitable relay contacts.
+- Keep water away from the Arduino and exposed electrical connections.
