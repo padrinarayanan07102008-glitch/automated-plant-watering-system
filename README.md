@@ -19,8 +19,6 @@ motor driver.
 - Forward, backward, left, right, and stop commands
 - Motor control using Arduino UNO and L298N
 
-## Hardware
-See [`Components_List.txt`](Components--List.txt) for the component list.
 
 ## Pin connections
 
